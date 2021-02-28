@@ -22,7 +22,6 @@
                     <excludes>
                         <exclude>
                             <groupId>org.projectlombok</groupId>
-This conversation was marked as resolved by KilJaeeun
                             <artifactId>lombok</artifactId>
                         </exclude>
                     </excludes>
